@@ -1,0 +1,18 @@
+﻿{
+  "name": "MediCore Hospital Management System",
+  "short_name": "MediCore",
+  "description": "Integrated Smart Hospital Management System",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F8F5",
+  "theme_color": "#123D2D",
+  "icons": [
+    {
+      "src": "/medicore-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
