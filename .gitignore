@@ -34,3 +34,6 @@ Thumbs.db
 
 # Logs
 *.log
+
+# TiDB SSL certificates
+backend/certs/
