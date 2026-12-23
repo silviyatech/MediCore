@@ -1,0 +1,64 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+
+  /* MediCore Green Theme */
+  --primary: #164B36;
+  --primary-light: #267653;
+  --secondary: #70A987;
+  --sage: #DCEBDD;
+  --mint: #F1F7F1;
+
+  /* Interface Colors */
+  --background: #F1F7F1;
+  --surface: #FFFFFF;
+  --text-primary: #26352D;
+  --text-secondary: #718078;
+  --border: #E3EBE4;
+
+  color: var(--text-primary);
+  background: var(--background);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#root {
+  min-height: 100vh;
+}
